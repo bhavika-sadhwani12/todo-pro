@@ -1,0 +1,13 @@
+.App {
+  font-family: sans-serif;
+  text-align: center;
+}
+
+ul {
+  list-style: none;
+  right: 10px;
+}
+
+.line-through {
+  text-decoration: line-through;
+}
